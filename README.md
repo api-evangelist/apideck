@@ -72,7 +72,7 @@ Apideck is the leading Unified API that doesn't store sensitive customer data. B
 
 Everything profiled for Apideck is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apideck/](https://apis.io/providers/apideck/)** — or go straight to one of the APIs or properties below.
 
-### APIs (55)
+### APIs (62)
 
 - [Apideck](https://apis.io/apis/apideck/apideck/) — Apideck is the leading Unified API that doesn't store sensitive customer data. Build and maintain native integrations into your product with an exceptional…
 - [Apideck Activities API](https://apis.io/apis/apideck/apideck-activities-api/) — The Activity resource represents a logged event or task, such as a meeting, call, or email, including details like type, date, duration, and associations…
@@ -86,19 +86,16 @@ Everything profiled for Apideck is published on APIs.io rather than in this repo
 - [Apideck Bill Payments API](https://apis.io/apis/apideck/apideck-bill-payments-api/) — A Bill Payment represents money paid to a supplier, including amount, date, payment method, and allocation to one or more bills.
 - [Apideck Bills API](https://apis.io/apis/apideck/apideck-bills-api/) — A Bill represents an invoice from a supplier, including line items, amounts, due date, payment status, and linked supplier.
 - [Apideck Categories API](https://apis.io/apis/apideck/apideck-categories-api/) — A Category represents a product or service grouping, including name and type for organizing invoice and bill line items.
-- [Apideck Companies API](https://apis.io/apis/apideck/apideck-companies-api/) — List companies accessible through the current connection. Only available for multi-company connectors.
 - [Apideck Company Info API](https://apis.io/apis/apideck/apideck-company-info-api/) — Company Info contains the organization's profile data including legal name, addresses, tax identifiers, currency, and fiscal year settings.
 - [Apideck Contacts API](https://apis.io/apis/apideck/apideck-contacts-api/) — The Contact resource represents individuals, including details such as name, contact information, associated company, and activity history.
 - [Apideck Credit Notes API](https://apis.io/apis/apideck/apideck-credit-notes-api/) — A Credit Note represents a reduction in the amount owed by a customer, including line items, amounts, and the linked customer or invoice.
 - [Apideck Custom Object Schemas API](https://apis.io/apis/apideck/apideck-custom-object-schemas-api/) — The Custom Object Schema resource represents the schema of a custom object.
 - [Apideck Custom Objects API](https://apis.io/apis/apideck/apideck-custom-objects-api/) — The Custom Object resource represents user-defined data structures in Salesforce, allowing storage of custom records with specific fields, relationships,…
 - [Apideck Customers API](https://apis.io/apis/apideck/apideck-customers-api/) — A Customer represents a buyer or client, including contact details, billing and shipping addresses, tax information, and payment terms.
-- [Apideck Departments API](https://apis.io/apis/apideck/apideck-departments-api/) — A Department represents an organizational unit, including name, code, and parent department for hierarchical structures.
 - [Apideck Drive Groups API](https://apis.io/apis/apideck/apideck-drive-groups-api/) — Drive Groups resource represents the groups of drives in the cloud storage service. It provides methods for managing and accessing the drive groups, such as…
 - [Apideck Drives API](https://apis.io/apis/apideck/apideck-drives-api/) — Drives resource represents logical containers for storing folders and files in the cloud storage service. It provides methods for managing and accessing the…
 - [Apideck Employee Payrolls API](https://apis.io/apis/apideck/apideck-employee-payrolls-api/) — An Employee Payroll represents an individual's pay details for a period, including gross pay, deductions, taxes, and net pay.
 - [Apideck Employee Schedules API](https://apis.io/apis/apideck/apideck-employee-schedules-api/) — An Employee Schedule represents work time assignments, including schedule entries with start time, end time, and work location.
-- [Apideck Employees API](https://apis.io/apis/apideck/apideck-employees-api/) — An Employee represents an individual within the organization for accounting purposes, including name, department, hire date, and employment status.
 - [Apideck Expense Categories API](https://apis.io/apis/apideck/apideck-expense-categories-api/) — An Expense Category classifies types of expenses within the organization, such as travel, meals, or office supplies. Used to categorize expense report line…
 - [Apideck Expense Reports API](https://apis.io/apis/apideck/apideck-expense-reports-api/) — An Expense Report is a collection of expense line items submitted by an employee for reimbursement, including amounts, categories, and approval status.
 - [Apideck Expenses API](https://apis.io/apis/apideck/apideck-expenses-api/) — An Expense represents a business expenditure, including amount, date, category, payment method, merchant, and account allocation.
@@ -129,10 +126,26 @@ Everything profiled for Apideck is published on APIs.io rather than in this repo
 - [Apideck Upload Sessions API](https://apis.io/apis/apideck/apideck-upload-sessions-api/) — Upload sessions resource represents the sessions used for uploading files to the cloud storage service. It provides methods for managing and accessing the…
 - [Apideck Users API](https://apis.io/apis/apideck/apideck-users-api/) — A User represents a CRM team member, including name, email, role, status, and associated permissions within the system.
 - [Apideck Webhook Events API](https://apis.io/apis/apideck/apideck-webhook-events-api/) — The Webhook Events API from Apideck — 0 operation(s) for webhook events.
+- [Apideck Accounting API](https://apis.io/apis/apideck/apideck-accounting-api/) — Invoices, bills, payments, journal entries, ledger accounts, tax rates and more across 33 accounting platforms.
+- [Apideck ATS API](https://apis.io/apis/apideck/apideck-ats-api/) — Applicants, applications and jobs across 11 applicant tracking systems.
+- [Apideck CRM API](https://apis.io/apis/apideck/apideck-crm-api/) — Contacts, companies, opportunities, leads and pipelines across 21 CRM platforms.
+- [Apideck Ecommerce API](https://apis.io/apis/apideck/apideck-ecommerce-api/) — Orders, products, customers and stores across Shopify, WooCommerce, BigCommerce and more.
+- [Apideck File Storage API](https://apis.io/apis/apideck/apideck-file-storage-api/) — Files, folders, shared links and drives across Google Drive, Dropbox, OneDrive, Box and SharePoint.
+- [Apideck HRIS API](https://apis.io/apis/apideck/apideck-hris-api/) — Employees, departments, time off and payroll across 60 HR platforms.
+- [Apideck Issue Tracking API](https://apis.io/apis/apideck/apideck-issue-tracking-api/) — Collections, tickets and comments across Jira, Linear, Asana and more.
+- [Apideck Companies API](https://apis.io/apis/apideck/apideck-companies-api/) — List companies accessible through the current connection. Only available for multi-company connectors.
+- [Apideck Departments API](https://apis.io/apis/apideck/apideck-departments-api/) — A Department represents an organizational unit, including name, code, and parent department for hierarchical structures.
+- [Apideck Employees API](https://apis.io/apis/apideck/apideck-employees-api/) — An Employee represents an individual within the organization for accounting purposes, including name, department, hire date, and employment status.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Apideck Webhooks](https://apis.io/asyncapis/apideck/apideck-webhooks/)
 
 #### MCP servers (1)
 
@@ -146,12 +159,16 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Apideck Agentic Access](https://apis.io/agentic-access/apideck/apideck-agentic-access/)
 
-#### JSON Schema (581)
+#### JSON Schema (609)
 
 The data models the API reads and writes.
 
 - [Account Code](https://apis.io/schemas/apideck/apideck-accountcode/)
 - [Account Id](https://apis.io/schemas/apideck/apideck-accountid/)
+- [AccountingBankAccount](https://apis.io/schemas/apideck/apideck-accounting-bank-account/)
+- [AccountingDepartment](https://apis.io/schemas/apideck/apideck-accounting-department/)
+- [AccountingEmployee](https://apis.io/schemas/apideck/apideck-accounting-employee/)
+- [AccountingLocation](https://apis.io/schemas/apideck/apideck-accounting-location/)
 - [AccountingBankAccount](https://apis.io/schemas/apideck/apideck-accountingbankaccount/)
 - [Accounting by Row](https://apis.io/schemas/apideck/apideck-accountingbyrow/)
 - [CompanyId](https://apis.io/schemas/apideck/apideck-accountingcompanyid/)
@@ -171,17 +188,19 @@ The data models the API reads and writes.
 - [AccountingWebhookEvent](https://apis.io/schemas/apideck/apideck-accountingwebhookevent/)
 - [Account Name](https://apis.io/schemas/apideck/apideck-accountname/)
 - [Is active](https://apis.io/schemas/apideck/apideck-active/)
-- [ActivitiesFilter](https://apis.io/schemas/apideck/apideck-activitiesfilter/)
-- [ActivitiesSort](https://apis.io/schemas/apideck/apideck-activitiessort/)
-- [Activity](https://apis.io/schemas/apideck/apideck-activity/)
-- [ActivityAttendee](https://apis.io/schemas/apideck/apideck-activityattendee/)
-- …and 556 more published on APIs.io
+- …and 584 more published on APIs.io
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
 - [Apideck Structure](https://apis.io/json-structure/apideck/apideck-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Apideck Context](https://apis.io/jsonld/apideck/apideck-context/)
 
 #### Vocabulary (1)
 
@@ -220,18 +239,52 @@ Postman and Open Collection request collections.
 - [Apideck Accounting Activities Employee Schedules API](https://apis.io/collections/apideck/open-apideck-employee-schedules-api/)
 - …and 85 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (53)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Apideck Activities Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-activities-api-phrasing-overlay/)
+- [Apideck Aged Creditors Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-aged-creditors-api-phrasing-overlay/)
+- [Apideck Aged Debtors Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-aged-debtors-api-phrasing-overlay/)
+- [Apideck Attachments Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-attachments-api-phrasing-overlay/)
+- [Apideck Balance Sheet Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-balance-sheet-api-phrasing-overlay/)
+- [Apideck Bank Accounts Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-bank-accounts-api-phrasing-overlay/)
+- [Apideck Bank Feed Accounts Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-bank-feed-accounts-api-phrasing-overlay/)
+- [Apideck Bank Feed Statements Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-bank-feed-statements-api-phrasing-overlay/)
+- [Apideck Bill Payments Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-bill-payments-api-phrasing-overlay/)
+- [Apideck Bills Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-bills-api-phrasing-overlay/)
+- [Apideck Categories Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-categories-api-phrasing-overlay/)
+- [Apideck Companies Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-companies-api-phrasing-overlay/)
+- [Apideck Company Info Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-company-info-api-phrasing-overlay/)
+- [Apideck Contacts Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-contacts-api-phrasing-overlay/)
+- [Apideck Credit Notes Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-credit-notes-api-phrasing-overlay/)
+- [Apideck Custom Object Schemas Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-custom-object-schemas-api-phrasing-overlay/)
+- [Apideck Custom Objects Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-custom-objects-api-phrasing-overlay/)
+- [Apideck Customers Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-customers-api-phrasing-overlay/)
+- [Apideck Departments Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-departments-api-phrasing-overlay/)
+- [Apideck Drive Groups Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-drive-groups-api-phrasing-overlay/)
+- [Apideck Drives Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-drives-api-phrasing-overlay/)
+- [Apideck Employee Payrolls Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-employee-payrolls-api-phrasing-overlay/)
+- [Apideck Employee Schedules Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-employee-schedules-api-phrasing-overlay/)
+- [Apideck Employees Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-employees-api-phrasing-overlay/)
+- [Apideck Expense Categories Api Phrasing Overlay](https://apis.io/overlays/apideck/apideck-expense-categories-api-phrasing-overlay/)
+- …and 28 more published on APIs.io
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Apideck — jsonschema rules](https://apis.io/rules/apideck/apideck-jsonschema-spectral-rules/)
+- [Apideck API Rules](https://apis.io/rules/apideck/apideck-rules/)
 
-#### Security (2)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Apideck Authentication](https://apis.io/security/apideck/apideck-authentication/)
 - [Apideck Domain Security](https://apis.io/security/apideck/apideck-domain-security/)
+- [Apideck Trust Center](https://apis.io/security/apideck/apideck-trust-center/)
+- [Apideck Vulnerability Disclosure](https://apis.io/security/apideck/apideck-vulnerability-disclosure/)
 
 #### Plans and pricing (2)
 
