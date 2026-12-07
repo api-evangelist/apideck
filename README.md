@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Apideck is the leading Unified API that doesn't store sensitive customer data. Build and maintain native integrations into your product with an exceptional Developer Experience.
+Apideck offers a unified API that connects to 55+ accounting and ERP platforms, enabling developers to read and write standardized accounting data such as invoices, bills, transactions, and financial statements through a single set of endpoints. The service targets vertical SaaS, B2B FinTech, and other product teams that need to integrate accounting functionality quickly, providing token handling, connection management, and real‑time data processing without storing customer records.
 
-**Areas:** Integration · Unified API · A2A
+**Areas:** Integration · Unified API · A2A · Accounting · API · ERP · SaaS · FinTech
 
 ## Apideck on APIs.io
 
@@ -159,7 +159,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Apideck Agentic Access](https://apis.io/agentic-access/apideck/apideck-agentic-access/)
 
-#### JSON Schema (609)
+#### JSON Schema (619)
 
 The data models the API reads and writes.
 
@@ -188,7 +188,7 @@ The data models the API reads and writes.
 - [AccountingWebhookEvent](https://apis.io/schemas/apideck/apideck-accountingwebhookevent/)
 - [Account Name](https://apis.io/schemas/apideck/apideck-accountname/)
 - [Is active](https://apis.io/schemas/apideck/apideck-active/)
-- …and 584 more published on APIs.io
+- …and 594 more published on APIs.io
 
 #### JSON Structure (1)
 
